@@ -7,6 +7,39 @@
   "ga_id": "G-P5G7Y2WVKC",
   "links": [
     {
+      "id": "link-1796261976959-0",
+      "type": "link",
+      "title": "에어메이드 가열 살균 가습기 열풍 건조 세척 아쿠아마린 9002",
+      "desc": "100도 가열 살균 + 열풍 건조까지! 물때 세균 걱정 없는 대용량 스테인리스 가습기",
+      "url": "https://www.coupang.com/vp/products/8401283931?itemId=24285311016&vendorItemId=91555656774",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/vendor_inventory/81f5/c65fe0f449cfae451179321f74b0deb31c86a36355888c3a7932cc8587cc.jpg",
+      "enabled": true,
+      "num": 94,
+      "category": "가전"
+    },
+    {
+      "id": "link-1796261976959-1",
+      "type": "link",
+      "title": "멀티비타민 오쏘몰 이뮨 30일분 + 바이탈M 7일분 증정 + 쇼핑백",
+      "desc": "비타민계의 에르메스! 하루 한 병 고함량 에너지 충전 + 7일분 추가 증정",
+      "url": "https://www.coupang.com/vp/products/7437344570?itemId=22746571081&vendorItemId=95827228777",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/vendor_inventory/8cbd/9f2a9356f025b004644c73bab6d7d116cadd1eaa93dd354c726a5d4b539c.jpg",
+      "enabled": true,
+      "num": 95,
+      "category": "건강"
+    },
+    {
+      "id": "link-1796261976959-2",
+      "type": "link",
+      "title": "브라운 체온계 IRT6525KO 아기 신생아 귀 체온계 야간모드",
+      "desc": "야간모드 무음 + 1초 측정 + 예열 팁! 신생아부터 성인까지 국민 귀 체온계",
+      "url": "https://www.coupang.com/vp/products/7613083729?itemId=20128635914&vendorItemId=87499030550",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/1025_amir_coupang_oct_80k/fae6/509a4540bca49f19f133fdda269098005e7fd3b6a0ec8c182c8a3054840b.jpg",
+      "enabled": true,
+      "num": 96,
+      "category": "육아"
+    },
+    {
       "id": "link-1796256911049-0",
       "type": "link",
       "title": "블랙트리 대형 크리스마스트리 150cm 지네전구 쿨 세트",
