@@ -7,6 +7,39 @@
   "ga_id": "G-P5G7Y2WVKC",
   "links": [
     {
+      "id": "link-1797141707129-2",
+      "type": "link",
+      "title": "헤트라스 퍼퓸 버블 대용량 핸드워시 515ml 2개입 선물세트 플라워파크",
+      "desc": "산양유 고보습과 은은한 플라워파크 퍼퓸 잔향, 고급 블랙 선물박스 구성 515ml 2개입",
+      "url": "https://www.coupang.com/vp/products/9304270142?itemId=26927084635&vendorItemId=87662292715",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/retail/images/313819288324499-03f7387f-9899-4ad3-b44a-fa63f1bf9048.jpg",
+      "enabled": true,
+      "num": 123,
+      "category": "생활용품"
+    },
+    {
+      "id": "link-1797141707129-1",
+      "type": "link",
+      "title": "브랜든 여행 압축 파우치 세트 S S M M L 캐리어 정리백",
+      "desc": "S·S·M·M·L 5종 세트 구성, 압축 지퍼만으로 캐리어 짐 부피를 절반 가까이 줄여주는 정리백",
+      "url": "https://www.coupang.com/vp/products/8530274261?itemId=22052350290&vendorItemId=89099611512",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/retail/images/1752199045963745-fbfff72c-ceb7-4f26-911c-182d78b57ff1.jpg",
+      "enabled": true,
+      "num": 122,
+      "category": "생활용품"
+    },
+    {
+      "id": "link-1797141707129-0",
+      "type": "link",
+      "title": "아이오페 6세대 슈퍼바이탈 크림 50ml 단품세트",
+      "desc": "겉돌지 않고 쫀쫀하게 스며들어 속건조와 탄력을 동시에 채우는 6세대 슈퍼바이탈 크림",
+      "url": "https://www.coupang.com/vp/products/540396?itemId=29058954916&vendorItemId=95985453696",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/retail/images/2026/08/28/18/6/ab67a415-6d4b-42b3-ace8-56531e851aaf.jpg",
+      "enabled": true,
+      "num": 121,
+      "category": "뷰티"
+    },
+    {
       "id": "link-1797053049511-2",
       "type": "link",
       "title": "밀본 올디브 보떼 새치용 염모제 뉴트럴브라운 셀프 뿌리염색",
