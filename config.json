@@ -7,6 +7,39 @@
   "ga_id": "G-P5G7Y2WVKC",
   "links": [
     {
+      "id": "link-1797319687338-2",
+      "type": "link",
+      "title": "뉴트로지나 딥클린 포밍 클렌저 100g 3개",
+      "desc": "모공 속 피지와 노폐물을 쫀쫀한 거품으로 미끌거림 없이 개운하게 세정하는 폼클렌저",
+      "url": "https://www.coupang.com/vp/products/4932903828?itemId=19682413285&vendorItemId=86456195084",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/vendor_inventory/ad4b/b13f87673861ec80d9e24f2cabc808b6c25d52564a36b8053322c18bf408.jpg",
+      "enabled": true,
+      "num": 129,
+      "category": "뷰티"
+    },
+    {
+      "id": "link-1797319687338-1",
+      "type": "link",
+      "title": "커리쉴 퍼펙션 컬크림 150ml 1개",
+      "desc": "딱딱하게 굳지 않고 탱글한 웨이브 컬을 자연스럽게 살려주는 미용실 추천 컬크림",
+      "url": "https://www.coupang.com/vp/products/6378708164?itemId=13543038341&vendorItemId=95462473708",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/retail/images/2026/05/19/16/4/8d806f51-afe2-4b96-b65f-ad5a5ef6ec69.jpg",
+      "enabled": true,
+      "num": 128,
+      "category": "헤어용품"
+    },
+    {
+      "id": "link-1797319687338-0",
+      "type": "link",
+      "title": "커리쉴 실키 오일 세럼 70ml 1개",
+      "desc": "10가지 자연 유래 오일 블렌딩으로 떡짐 없이 실크처럼 윤기 채워주는 헤어 에센스",
+      "url": "https://www.coupang.com/vp/products/8747575735?itemId=24641520003&vendorItemId=86409026190",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/vendor_inventory/image_audit/prod/2a22393b-0a8f-461b-aa86-67426e7f4850_fixing_v2.png",
+      "enabled": true,
+      "num": 127,
+      "category": "헤어용품"
+    },
+    {
       "id": "link-1797306840851-2",
       "type": "link",
       "title": "티나인랩 티나인 보풀제거기 6중날 무선 세탁소용 휴대용 가정용 전기식 만능 니트 옷 TN-3000",
