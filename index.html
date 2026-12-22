@@ -340,6 +340,51 @@
         btn.classList.toggle('visible', !e.isIntersecting);
       }, { threshold: 0 }).observe(sentinel);
     })();
+
+    // 상품 이미지 확대 팝업 (마우스 올리면 표시, 터치 기기 제외)
+    (function() {
+      if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+      const pop = document.createElement('div');
+      pop.className = 'thumb-zoom';
+      const img = document.createElement('img');
+      img.alt = '';
+      pop.appendChild(img);
+      document.body.appendChild(pop);
+
+      function place(thumb) {
+        const r = thumb.getBoundingClientRect();
+        const w = pop.offsetWidth, h = pop.offsetHeight, gap = 12, m = 8;
+        let left = r.right + gap;
+        if (left + w > innerWidth - m) left = r.left - gap - w;
+        if (left < m) left = Math.max(m, Math.min(innerWidth - w - m, r.left));
+        let top = r.top + r.height / 2 - h / 2;
+        top = Math.max(m, Math.min(innerHeight - h - m, top));
+        pop.style.left = left + 'px';
+        pop.style.top = top + 'px';
+      }
+      function hide() { pop.classList.remove('show'); }
+
+      let current = null;
+      img.addEventListener('load', () => { if (current && pop.classList.contains('show')) place(current); });
+      document.addEventListener('mouseover', e => {
+        const thumb = e.target.closest && e.target.closest('.link-thumb');
+        if (!thumb || thumb === current) return;
+        const src = thumb.querySelector('img');
+        if (!src || !src.currentSrc) return;
+        current = thumb;
+        img.src = src.currentSrc;
+        pop.classList.add('show');
+        place(thumb);
+      });
+      document.addEventListener('mouseout', e => {
+        if (!current) return;
+        const to = e.relatedTarget;
+        if (to && current.contains(to)) return;
+        if (e.target.closest && e.target.closest('.link-thumb') === current) { current = null; hide(); }
+      });
+      addEventListener('scroll', () => { current = null; hide(); }, { passive: true });
+      document.addEventListener('click', () => { current = null; hide(); });
+    })();
   </script>
 </body>
 </html>

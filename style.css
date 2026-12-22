@@ -389,6 +389,27 @@ body {
   background: #f3f4f6;
 }
 
+/* 상품 이미지 확대 팝업 */
+.thumb-zoom {
+  position: fixed;
+  z-index: 1000;
+  display: none;
+  padding: 6px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+  pointer-events: none;
+}
+.thumb-zoom.show { display: block; }
+.thumb-zoom img {
+  display: block;
+  width: min(280px, 70vw);
+  height: auto;
+  max-height: min(320px, 70vh);
+  object-fit: contain;
+  border-radius: 12px;
+}
+
 /* 검색 + 카테고리 탭 */
 .filter-wrap {
   width: 100%;
