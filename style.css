@@ -253,8 +253,8 @@ body {
 }
 
 .link-card:hover {
-  background: #fed7aa;
-  box-shadow: 0 6px 20px rgba(251,146,60,0.3);
+  background: #e0e7ff;
+  box-shadow: 0 6px 20px rgba(99,102,241,0.35);
   transform: translateY(-2px);
 }
 
@@ -392,7 +392,7 @@ body {
 /* 상품 이미지 마우스 오버 효과 (PC 전용) */
 .link-thumb img { transition: transform 0.25s, filter 0.25s; }
 @media (hover: hover) and (pointer: fine) {
-  .link-card:hover { border-color: #f97316; }
+  .link-card:hover { border-color: #6366f1; }
   .link-card:hover .link-thumb img { transform: scale(1.12); filter: brightness(1.06) saturate(1.15); }
 }
 
