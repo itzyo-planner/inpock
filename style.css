@@ -396,10 +396,42 @@ a.link-card:nth-of-type(even) {
   background: #f3f4f6;
 }
 
+/* 기본 모양 (모바일/PC 공통): 둥근 카드 + 왼쪽 그라데이션 띠 + 부드러운 그림자 */
+a.link-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 16px 18px 16px 22px;
+  border: 1px solid rgba(251,146,60,0.25);
+  box-shadow: 0 8px 24px rgba(251,146,60,0.16), 0 1px 3px rgba(0,0,0,0.04);
+}
+a.link-card::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 6px;
+  background: linear-gradient(180deg, #ff8a3d, #ff3d77);
+}
+a.link-card:nth-of-type(even) {
+  border-color: rgba(96,165,250,0.35);
+  box-shadow: 0 8px 24px rgba(59,130,246,0.16), 0 1px 3px rgba(0,0,0,0.04);
+}
+a.link-card:nth-of-type(even)::before {
+  background: linear-gradient(180deg, #38bdf8, #8b5cf6);
+}
+a.link-card .link-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+a.link-card .link-title { font-weight: 700; }
+
 /* 상품 이미지 마우스 오버 효과 (PC 전용) */
 .link-thumb img { transition: transform 0.25s, filter 0.25s; }
 @media (hover: hover) and (pointer: fine) {
-  .link-card:hover {
+  a.link-card:hover::before { opacity: 0; }
+  a.link-card:hover {
     background: linear-gradient(120deg, #ff8a3d 0%, #ff3d77 55%, #8b5cf6 100%);
     border-color: transparent;
     box-shadow: 0 10px 30px rgba(255,61,119,0.35), 0 0 0 4px rgba(139,92,246,0.15);
