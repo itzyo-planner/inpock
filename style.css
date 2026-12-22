@@ -252,6 +252,13 @@ body {
   box-shadow: 0 2px 10px rgba(251,146,60,0.12);
 }
 
+/* 짝수번째 카드: 다른 색(하늘색) — 홀수는 기본 주황 */
+a.link-card:nth-of-type(even) {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  box-shadow: 0 2px 10px rgba(59,130,246,0.14);
+}
+
 .link-card:hover {
   background: #e0e7ff;
   box-shadow: 0 6px 20px rgba(99,102,241,0.35);
