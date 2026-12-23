@@ -7,6 +7,39 @@
   "ga_id": "G-P5G7Y2WVKC",
   "links": [
     {
+      "id": "link-1797989435034-153",
+      "type": "link",
+      "title": "삼성 비스포크 AI콤보 세탁25kg 건조18kg",
+      "desc": "세탁 25kg·건조 18kg을 한 대에 담아 빨래 옮길 필요 없는 1등급 올인원 세탁건조기",
+      "url": "https://link.coupang.com/a/jHar6ovAAu",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/retail/images/33980755323031-f0464682-29a2-4543-a2ca-baf7e3665969.jpg",
+      "enabled": true,
+      "category": "생활가전",
+      "num": 153
+    },
+    {
+      "id": "link-1797989435035-152",
+      "type": "link",
+      "title": "앤커 랩탑 파워뱅크 25000mAh 165W A1695",
+      "desc": "C타입 케이블 2개 내장에 최대 165W 출력·기내반입 가능 용량을 갖춘 노트북용 보조배터리",
+      "url": "https://link.coupang.com/a/jHar0MxpU4",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/vendor_inventory/894d/3712613857bab83bdcb204fc7313c4f75f5db3650bef9f54dead76dce3df.jpg",
+      "enabled": true,
+      "category": "디지털",
+      "num": 152
+    },
+    {
+      "id": "link-1797989435036-151",
+      "type": "link",
+      "title": "뉴케어 완전 균형영양식 구수한맛 200ml",
+      "desc": "한 팩 200ml에 5대 영양소를 고르게 담은 비림 없이 고소한 아침 대용·영양 간식",
+      "url": "https://link.coupang.com/a/jHKMXQZew0",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640/image/retail/images/18720763403680-b533884f-9060-49fa-a2ff-18db8cc73b77.png",
+      "enabled": true,
+      "category": "식품",
+      "num": 151
+    },
+    {
       "id": "link-1797955429155-150",
       "type": "link",
       "title": "에이지투웨니스 글래스 스킨 에센스 팩트 글로우",
